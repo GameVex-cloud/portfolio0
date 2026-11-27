@@ -22,6 +22,22 @@ const GAMES = [
         isNew: false
     },
     {
+        name: "first light 007",
+        year: 2026,
+        category: "أكشن",
+        appid: null,
+        cover: "images/007.jpg",
+        background: "images/007.jpg",
+        onlinePrice: null,
+        offlinePrice: 300,
+        onlineOffer: null,
+        offlineOffer: 220,
+        onlineSoldOut: false,
+        offlineSoldOut: false,
+        featured: true,
+        isNew: true
+    },
+    {
         name: "Phantom Blade ZERO",
         year: 2026,
         category: "أكشن",
@@ -31,11 +47,28 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 800,
         onlineOffer: null,
-        offlineOffer: 650,
+        offlineOffer: 550,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: true,
         isNew: true
+    },
+     {
+        name: "God of War Ragnarök",
+        year: 2022,
+        category: "قصة",
+        description: "الجليد يحاط بك من جميع النواحي اكتشف العوالم التاسعة مع قتال ثور",
+        appid: null,
+        cover: "images/god.jpg",
+        background: "images/god.jpg",
+        onlinePrice: null,
+        offlinePrice: 300,
+        onlineOffer: null,
+        offlineOffer: 230,
+        onlineSoldOut: false,
+        offlineSoldOut: false,
+        featured: true,
+        isNew: false
     },
     {
         name: "Resedint Evil PACK",
@@ -700,6 +733,30 @@ const PS_GAMES = [
         isNew: true
     },
     {
+        name: "first light 007",
+        year: 2026,
+        category: "أكشن",
+        cover: "images/007.jpg",
+        background: "images/007.jpg",
+
+        primaryPrice: 1950,
+        primaryOffer: null,
+        primarySoldOut: false,
+        secondaryPrice: 1500,
+        secondaryOffer: null,
+        secondarySoldOut: false,
+
+        ps4PrimaryPrice: null,
+        ps4PrimaryOffer: null,
+        ps4PrimarySoldOut: false,
+        ps4SecondaryPrice: null,
+        ps4SecondaryOffer: null,
+        ps4SecondarySoldOut: false,
+
+        featured: true,
+        isNew: true
+    },
+    {
         name: "call of duty modern warfare 4",
         year: 2026,
         category: "أكشن",
@@ -834,6 +891,60 @@ const PS_GAMES = [
         secondarySoldOut: false,
 
         ps4PrimaryPrice: null,
+        ps4PrimaryOffer: null,
+        ps4PrimarySoldOut: false,
+        ps4SecondaryPrice: null,
+        ps4SecondaryOffer: null,
+        ps4SecondarySoldOut: false,
+
+        featured: true,
+        isNew: false
+    },
+     {
+        name: "RE9",
+        year: 2026,
+        category: "رعب",
+        cover: "images/re9.jpg",
+        background: "images/re9.jpg",
+        description: "افضل لعبة لعام 2026 خوض تجربة مليئة بالاستكشافات واللحاظات المرعبة",
+        primaryPrice: 1800,
+        primaryOffer: null,
+        primarySoldOut: false,
+        secondaryPrice: 1500,
+        secondaryOffer: null,
+        secondarySoldOut: false,
+
+        ps4PrimaryPrice: null,
+        ps4PrimaryOffer: null,
+        ps4PrimarySoldOut: false,
+        ps4SecondaryPrice: null,
+        ps4SecondaryOffer: null,
+        ps4SecondarySoldOut: false,
+
+        featured: true,
+        isNew: true
+    },
+    {
+        name: "ps card",
+        year: "soon",
+        cover: "images/pscard.jpg",
+    },
+
+     {
+        name: "GTA V",
+        year: 2014,
+        category: "عالم مفتوح",
+        cover: "images/gtav.png",
+        background: "images/gta.png",
+
+        primaryPrice: 900,
+        primaryOffer: 750,
+        primarySoldOut: false,
+        secondaryPrice: null,
+        secondaryOffer: null,
+        secondarySoldOut: false,
+
+        ps4PrimaryPrice: 750,
         ps4PrimaryOffer: null,
         ps4PrimarySoldOut: false,
         ps4SecondaryPrice: null,
