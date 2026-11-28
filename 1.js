@@ -3,6 +3,24 @@ const VODAFONE_CASH_NUMBER = "01033002607";
 const DEFAULT_IMAGE = "images/default.jpg";
 
 const GAMES = [
+
+    {
+        name: "bodyCam",
+        year: 2026,
+        category: "أكشن",
+        description: "استمتع بافضل لعبة منظور شخصي للعمليات الخاصة",
+        appid: null,
+        cover: "images/cam.jpg",
+        background: "images/cam.jpg",
+        onlinePrice: 800,
+        offlinePrice: null,
+        onlineOffer: null,
+        offlineOffer: null,
+        onlineSoldOut: false,
+        offlineSoldOut: false,
+        featured: true,
+        isNew: true
+    },
     {
         name: "Assassins Creed PACK",
         year: null,
