@@ -4,17 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GAME.VEX | Gaming Store</title>
-
 <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+<!-- Snow animation: sides only -->
+<div class="snow-side snow-right" aria-hidden="true"></div>
+<div class="snow-side snow-left" aria-hidden="true"></div>
+
 <header>
 <div class="container nav">
 <a href="#" class="logo" onclick="showHome();return false">GAME<span>.</span>VEX</a>
 <div class="nav-actions">
-<input class="search" id="searchInput" placeholder="ابحث عن لعبة..." oninput="renderAll()">
+<input class="search" id="searchInput" placeholder="ابحث عن لعبة أو بطاقة..." oninput="renderAll()">
 <button class="cart-button" onclick="toggleCart(true)">السلة <span class="cart-count" id="cartCount">0</span></button>
 </div>
 </div>
@@ -27,6 +30,7 @@
 <a class="quick-link offers" href="#offersSection" onclick="setActiveNav(this)"><span class="nav-dot"></span> العروض</a>
 <a class="quick-link featured" href="#featuredSection" onclick="setActiveNav(this)"><span class="nav-dot"></span> المميزة</a>
 <a class="quick-link ps" href="#psSection" onclick="setActiveNav(this)"><span class="nav-dot"></span> PlayStation</a>
+<a class="quick-link ps-card-nav" href="#psCardsSection" onclick="setActiveNav(this)"><span class="nav-dot"></span> PS CARD</a>
 </div>
 </nav>
 </header>
@@ -121,6 +125,22 @@
 <div class="games-grid" id="psGrid"></div>
 </section>
 
+<!-- PS CARD SECTION -->
+<section class="section special-section ps-cards-section" id="psCardsSection">
+<div class="section-heading">
+<div class="section-title-group">
+<div class="section-icon">💳</div>
+<div>
+<h2>شحن <span>PS CARD</span></h2>
+<p class="section-subtitle">اختار المتجر وفئة بطاقة الشحن المناسبة ليك</p>
+</div>
+</div>
+</div>
+
+<div class="ps-card-stores" id="psCardStores"></div>
+<div class="games-grid" id="psCardsGrid"></div>
+</section>
+
 </div>
 </main>
 
@@ -208,12 +228,11 @@
 </div>
 </div>
 
-<p>© 2026 GAME.VEX</p>
+<p>©️ 2026 GAME.VEX</p>
 </div>
 </footer>
 
 <script src="1.js"></script>
 
 </body>
-
 </html>

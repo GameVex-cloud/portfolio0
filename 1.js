@@ -2,6 +2,8 @@ const WHATSAPP_NUMBER = "201033002607";
 const VODAFONE_CASH_NUMBER = "01033002607";
 const DEFAULT_IMAGE = "images/default.jpg";
 
+
+
 const GAMES = [
 
     {
@@ -65,13 +67,13 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 800,
         onlineOffer: null,
-        offlineOffer: 550,
+        offlineOffer: 450,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: true,
         isNew: true
     },
-     {
+    {
         name: "God of War Ragnarök",
         year: 2022,
         category: "قصة",
@@ -100,7 +102,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 550,
         onlineOffer: null,
-        offlineOffer: 450,
+        offlineOffer: 400,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: true,
@@ -116,7 +118,7 @@ const GAMES = [
         onlinePrice: 1300,
         offlinePrice: 300,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 220,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: true,
@@ -133,7 +135,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 300,
         onlineOffer: null,
-        offlineOffer: 250,
+        offlineOffer: 200,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: true,
@@ -165,7 +167,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 300,
         onlineOffer: null,
-        offlineOffer: 250,
+        offlineOffer: 200,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: true,
@@ -181,7 +183,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 300,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 200,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: true,
@@ -229,7 +231,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 300,
         onlineOffer: null,
-        offlineOffer: 250,
+        offlineOffer: 200,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: true,
@@ -242,10 +244,10 @@ const GAMES = [
         appid: null,
         cover: "images/cod4.jpg",
         background: "images/cod4.jpg",
-        onlinePrice: 3000,
+        onlinePrice: 3500,
         offlinePrice: 450,
-        onlineOffer: 2500,
-        offlineOffer: 350,
+        onlineOffer: 3000,
+        offlineOffer: 260,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: true,
@@ -261,7 +263,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 300,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 220,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: true,
@@ -277,7 +279,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 300,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 220,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: true,
@@ -293,7 +295,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 300,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 220,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: false,
@@ -309,7 +311,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 400,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 250,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: true,
@@ -322,10 +324,10 @@ const GAMES = [
         appid: 271590,
         cover: "",
         background: "",
-        onlinePrice: 300,
+        onlinePrice: 700,
         offlinePrice: 250,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 200,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: false,
@@ -357,7 +359,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 300,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 200,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: false,
@@ -373,7 +375,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 250,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 200,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: false,
@@ -389,7 +391,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 300,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 200,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: false,
@@ -437,7 +439,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 300,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 200,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: true,
@@ -450,10 +452,10 @@ const GAMES = [
         appid: 1426210,
         cover: "",
         background: "",
-        onlinePrice: 300,
-        offlinePrice: 300,
+        onlinePrice: 500,
+        offlinePrice: 250,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 200,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: true,
@@ -469,28 +471,13 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 300,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 200,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: true,
         isNew: false
     },
-    {
-        name: "Horizon Forbidden West",
-        year: 2024,
-        category: "عالم مفتوح",
-        appid: 2420110,
-        cover: "",
-        background: "",
-        onlinePrice: null,
-        offlinePrice: 350,
-        onlineOffer: null,
-        offlineOffer: null,
-        onlineSoldOut: false,
-        offlineSoldOut: false,
-        featured: true,
-        isNew: false
-    },
+    
     {
         name: "Ghost of Tsushima",
         year: 2024,
@@ -501,7 +488,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 350,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 180,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: true,
@@ -517,7 +504,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 350,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 200,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: true,
@@ -530,7 +517,7 @@ const GAMES = [
         appid: 553850,
         cover: "",
         background: "",
-        onlinePrice: 350,
+        onlinePrice: 1200,
         offlinePrice: null,
         onlineOffer: null,
         offlineOffer: null,
@@ -549,7 +536,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 300,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 200,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: false,
@@ -571,22 +558,7 @@ const GAMES = [
         featured: false,
         isNew: false
     },
-    {
-        name: "The Callisto Protocol",
-        year: 2022,
-        category: "رعب",
-        appid: 1544020,
-        cover: "",
-        background: "",
-        onlinePrice: null,
-        offlinePrice: 250,
-        onlineOffer: null,
-        offlineOffer: null,
-        onlineSoldOut: false,
-        offlineSoldOut: false,
-        featured: false,
-        isNew: false
-    },
+    
     {
         name: "DOOM Eternal",
         year: 2020,
@@ -613,7 +585,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 250,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 200,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: false,
@@ -629,7 +601,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 250,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 200,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: false,
@@ -645,7 +617,7 @@ const GAMES = [
         onlinePrice: null,
         offlinePrice: 250,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 200,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: false,
@@ -700,6 +672,8 @@ const GAMES = [
         isNew: false
     }
 ];
+
+
 
 const PS_GAMES = [
     {
@@ -918,7 +892,7 @@ const PS_GAMES = [
         featured: true,
         isNew: false
     },
-     {
+    {
         name: "RE9",
         year: 2026,
         category: "رعب",
@@ -943,12 +917,6 @@ const PS_GAMES = [
         isNew: true
     },
     {
-        name: "ps card",
-        year: "soon",
-        cover: "images/pscard.jpg",
-    },
-
-     {
         name: "GTA V",
         year: 2014,
         category: "عالم مفتوح",
@@ -973,6 +941,50 @@ const PS_GAMES = [
         isNew: false
     }
 ];
+
+
+
+const PS_CARD_STORES = [
+    { id: "saudi", name: "السعودي", flag: "🇸🇦" },
+    { id: "usa", name: "الأمريكي", flag: "🇺🇸" },
+    { id: "uae", name: "الإماراتي", flag: "🇦🇪" },
+    { id: "uk", name: "البريطاني", flag: "🇬🇧" }
+];
+
+const PS_CARD_DENOMINATIONS = [5, 10, 20, 25, 50, 75, 100, 150, 200];
+
+const PS_CARD_INVENTORY = {};
+
+PS_CARD_STORES.forEach(store => {
+    PS_CARD_INVENTORY[store.id] = {};
+
+    PS_CARD_DENOMINATIONS.forEach(value => {
+        PS_CARD_INVENTORY[store.id][value] = {
+            price: null,
+            stock: 0
+        };
+    });
+});
+
+PS_CARD_INVENTORY.saudi[5] = { price: 370, stock: 5 };
+PS_CARD_INVENTORY.saudi[10] = { price: 620, stock: 3 };
+PS_CARD_INVENTORY.saudi[25] = { price:1550 , stock: 5 };
+
+PS_CARD_INVENTORY.saudi[50] = { price: 900, stock: 5 };
+
+
+PS_CARD_INVENTORY.usa[20] = { price: 950, stock: 4 };
+
+PS_CARD_INVENTORY.usa[50] = { price: 3100, stock: 2 };
+
+PS_CARD_INVENTORY.usa[100] = { price: 6100, stock: 1 };
+
+
+
+
+
+
+
 
 const DESCRIPTIONS = {
     "red dead redemption 2": "عِش مغامرة ملحمية في عالم مفتوح واسع مليء بالتفاصيل والشخصيات والمهام.",
@@ -1018,9 +1030,12 @@ function getDescription(game) {
         `استمتع بتجربة ${game.name} في مغامرة تجمع بين أسلوب اللعب المميز والتحديات المختلفة.`;
 }
 
+
+
 let activeCategory = "الكل";
 let currentGame = null;
 let selectedPSEdition = "PS5|primary";
+let selectedPSCardStore = "saudi";
 let cart = [];
 
 try {
@@ -1037,6 +1052,8 @@ try {
 } catch (error) {
     cart = [];
 }
+
+
 
 function escapeText(value) {
     return String(value ?? "")
@@ -1101,6 +1118,8 @@ function getBackground(game) {
 function getGameId(game, mode) {
     return game.name + "|" + mode;
 }
+
+
 
 function getPSEdition(game, platform, edition) {
     if (edition === undefined) {
@@ -1246,6 +1265,8 @@ function psCardPrices(game) {
     `;
 }
 
+
+
 function gameCard(game) {
     const image = getImage(game);
     const isPS = game.platform === "PS";
@@ -1363,6 +1384,202 @@ function gameCard(game) {
     `;
 }
 
+
+
+function renderPSCardStores() {
+    const container = document.getElementById("psCardStores");
+
+    container.innerHTML = PS_CARD_STORES.map(store => `
+        <button
+            class="ps-store-btn ${selectedPSCardStore === store.id ? "active" : ""}"
+            onclick="selectPSCardStore('${store.id}')"
+        >
+            ${store.flag} ${store.name}
+        </button>
+    `).join("");
+}
+
+function selectPSCardStore(storeId) {
+    const exists = PS_CARD_STORES.some(store => store.id === storeId);
+
+    if (!exists) return;
+
+    selectedPSCardStore = storeId;
+
+    renderPSCardStores();
+    renderPSCards();
+}
+
+function getPSCardStore(storeId) {
+    return PS_CARD_STORES.find(store => store.id === storeId);
+}
+
+function getPSCardInventory(storeId, denomination) {
+    return PS_CARD_INVENTORY?.[storeId]?.[denomination] || {
+        price: null,
+        stock: 0
+    };
+}
+
+function renderPSCards() {
+    const container = document.getElementById("psCardsGrid");
+
+    if (!container) return;
+
+    const store = getPSCardStore(selectedPSCardStore);
+
+    if (!store) return;
+
+    const search = document
+        .getElementById("searchInput")
+        .value
+        .trim()
+        .toLowerCase();
+
+    const cards = PS_CARD_DENOMINATIONS.filter(value => {
+        const searchText = (
+            String(value) + " usd " +
+            store.name + " ps card"
+        ).toLowerCase();
+
+        return searchText.includes(search);
+    });
+
+    if (!cards.length) {
+        container.innerHTML = `
+            <div class="empty-message">
+                لا توجد بطاقات مطابقة للبحث
+            </div>
+        `;
+        return;
+    }
+
+    container.innerHTML = cards.map(value => {
+        const inventory = getPSCardInventory(store.id, value);
+
+        const price = inventory.price;
+        const stock = Math.max(0, Number(inventory.stock) || 0);
+
+        const hasPrice =
+            price !== null &&
+            price !== undefined &&
+            Number.isFinite(Number(price)) &&
+            Number(price) > 0;
+
+        const available = hasPrice && stock > 0;
+
+        let priceText = hasPrice
+            ? Number(price).toLocaleString("en-US") + " EGP"
+            : "لن تتوفر بعد";
+
+        let stockText = stock > 0
+            ? `متاح ${stock} بطاقة`
+            : "نفذت الكمية";
+
+        return `
+            <article class="ps-card-product">
+    <div class="ps-card-product-cover">
+        <img src="images/pscard.jpg" alt="PlayStation Gift Card">
+    </div>
+</article>
+
+                <div class="ps-card-product-info">
+                    <h3>PlayStation Gift Card</h3>
+
+                    <div class="ps-card-region">
+                        ${store.flag} المتجر ${store.name}
+                    </div>
+
+                    <div class="ps-card-value">
+                        $${value} USD
+                    </div>
+
+                    <div class="ps-card-egp">
+                        ${priceText}
+                    </div>
+
+                    <div class="ps-card-stock ${available ? "" : "sold"}">
+                        ${stockText}
+                    </div>
+
+                    <button
+                        class="ps-card-add"
+                        onclick="addPSCardToCart('${store.id}', ${value})"
+                        ${available ? "" : "disabled"}
+                    >
+                        ${available ? "أضف إلى السلة" : "غير متاح"}
+                    </button>
+                </div>
+            </article>
+        `;
+    }).join("");
+}
+
+function addPSCardToCart(storeId, denomination) {
+    const store = getPSCardStore(storeId);
+
+    if (!store) return;
+
+    const inventory = getPSCardInventory(storeId, denomination);
+
+    const price = Number(inventory.price);
+    const stock = Math.max(0, Number(inventory.stock) || 0);
+
+    if (
+        inventory.price === null ||
+        inventory.price === undefined ||
+        !Number.isFinite(price) ||
+        price <= 0
+    ) {
+        alert("لم يتم تحديد سعر هذه البطاقة بعد.");
+        return;
+    }
+
+    if (stock <= 0) {
+        alert("هذه البطاقة نفدت من المخزون.");
+        return;
+    }
+
+    const id = `PSCARD|${storeId}|${denomination}`;
+
+    const existing = cart.find(item => item.id === id);
+    const currentQuantity = existing
+        ? Number(existing.quantity || 0)
+        : 0;
+
+    if (currentQuantity >= stock) {
+        alert("الكمية الموجودة في السلة وصلت إلى المخزون المتاح.");
+        return;
+    }
+
+    if (existing) {
+        existing.quantity = currentQuantity + 1;
+    } else {
+        cart.push({
+            id: id,
+            type: "ps-card",
+            name: `PS CARD $${denomination}`,
+            storeId: storeId,
+            storeName: store.name,
+            storeFlag: store.flag,
+            denomination: denomination,
+            mode: "ps-card",
+            platform: "PS-CARD",
+            price: price,
+            image: "",
+            quantity: 1
+        });
+    }
+
+    saveCart();
+    renderCart();
+    toggleCart(true);
+}
+
+/* =========================
+   GRID AND CATEGORIES
+========================= */
+
 function renderGrid(elementId, games, emptyText) {
     const element = document.getElementById(elementId);
 
@@ -1439,6 +1656,7 @@ function renderAll() {
     ];
 
     renderCategories();
+
     renderGrid("allGamesGrid", allGames);
     renderGrid("onlineGrid", pcGames.filter(game => game.mode === "online"));
     renderGrid("offlineGrid", pcGames.filter(game => game.mode === "offline"));
@@ -1494,7 +1712,14 @@ function renderAll() {
         })),
         "لم يتم العثور علي اي العاب"
     );
+
+    renderPSCardStores();
+    renderPSCards();
 }
+
+/* =========================
+   NAVIGATION
+========================= */
 
 function setActiveNav(element) {
     document.querySelectorAll(".quick-link").forEach(link => {
@@ -1503,6 +1728,10 @@ function setActiveNav(element) {
 
     element.classList.add("active");
 }
+
+/* =========================
+   GAME DETAILS
+========================= */
 
 function getFirstAvailablePSEdition(game) {
     const choices = [
@@ -1780,6 +2009,10 @@ function showHome() {
     });
 }
 
+/* =========================
+   CART STORAGE
+========================= */
+
 function saveCart() {
     try {
         localStorage.setItem("gamevex_cart", JSON.stringify(cart));
@@ -1787,6 +2020,10 @@ function saveCart() {
         console.warn("تعذر حفظ السلة");
     }
 }
+
+/* =========================
+   ADD GAMES TO CART
+========================= */
 
 function addToCart(encodedId) {
     let id;
@@ -1869,6 +2106,10 @@ function addToCart(encodedId) {
     toggleCart(true);
 }
 
+/* =========================
+   REMOVE FROM CART
+========================= */
+
 function removeFromCart(index) {
     if (index < 0 || index >= cart.length) return;
 
@@ -1877,6 +2118,10 @@ function removeFromCart(index) {
     saveCart();
     renderCart();
 }
+
+/* =========================
+   CART DISPLAY
+========================= */
 
 function renderCart() {
     const itemsElement = document.getElementById("cartItems");
@@ -1893,38 +2138,57 @@ function renderCart() {
             <p class="empty-message">السلة فارغة حاليًا</p>
         `;
     } else {
-        itemsElement.innerHTML = cart.map((item, index) => `
-            <div class="cart-item">
-                <img
-                    src="${escapeText(item.image || DEFAULT_IMAGE)}"
-                    alt="${escapeText(item.name)}"
-                    onerror="this.onerror=null;this.src='${DEFAULT_IMAGE}'"
-                >
+        itemsElement.innerHTML = cart.map((item, index) => {
+            const isPSCard =
+                item.type === "ps-card" ||
+                item.platform === "PS-CARD";
 
-                <div class="cart-item-info">
-                    <strong>${escapeText(item.name)}</strong>
+            const itemImage = isPSCard
+                ? ""
+                : escapeText(item.image || DEFAULT_IMAGE);
 
-                    <small>
-                        ${escapeText(
-                            item.platform === "PS"
-                                ? modeName(item.mode, item.psPlatform || "PS5")
-                                : modeName(item.mode)
-                        )} × ${Number(item.quantity)}
-                    </small>
+            const itemName = escapeText(item.name);
 
-                    <div class="cart-item-price">
-                        ${Number(item.price) * Number(item.quantity)} EGP
+            let itemDescription = "";
+
+            if (isPSCard) {
+                itemDescription =
+                    `${escapeText(item.storeFlag || "")} ${escapeText(item.storeName || "")} • بطاقة $${Number(item.denomination || 0)}`;
+            } else {
+                itemDescription = item.platform === "PS"
+                    ? modeName(item.mode, item.psPlatform || "PS5")
+                    : modeName(item.mode);
+            }
+
+            return `
+                <div class="cart-item">
+                    <img
+                        src="${itemImage || DEFAULT_IMAGE}"
+                        alt="${itemName}"
+                        onerror="this.onerror=null;this.src='${DEFAULT_IMAGE}'"
+                    >
+
+                    <div class="cart-item-info">
+                        <strong>${itemName}</strong>
+
+                        <small>
+                            ${itemDescription} × ${Number(item.quantity)}
+                        </small>
+
+                        <div class="cart-item-price">
+                            ${Number(item.price) * Number(item.quantity)} EGP
+                        </div>
                     </div>
-                </div>
 
-                <button
-                    class="remove-item"
-                    onclick="removeFromCart(${index})"
-                >
-                    ×
-                </button>
-            </div>
-        `).join("");
+                    <button
+                        class="remove-item"
+                        onclick="removeFromCart(${index})"
+                    >
+                        ×
+                    </button>
+                </div>
+            `;
+        }).join("");
     }
 
     const total = cart.reduce(
@@ -1938,6 +2202,10 @@ function renderCart() {
     updateCheckoutState();
 }
 
+/* =========================
+   CART OPEN / CLOSE
+========================= */
+
 function toggleCart(show) {
     document
         .getElementById("cartOverlay")
@@ -1949,6 +2217,10 @@ function overlayClose(event) {
         toggleCart(false);
     }
 }
+
+/* =========================
+   CHECKOUT FORM
+========================= */
 
 const customerNameInput = document.getElementById("customerName");
 const customerPhoneInput = document.getElementById("customerPhone");
@@ -1977,7 +2249,7 @@ function updateCheckoutState() {
     );
 
     if (!hasItems) {
-        checkoutHint.textContent = "أضف لعبة إلى السلة أولًا.";
+        checkoutHint.textContent = "أضف لعبة أو بطاقة إلى السلة أولًا.";
     } else if (!validName) {
         checkoutHint.textContent = "اكتب اسمك بالكامل لتفعيل الطلب.";
     } else if (!validPhone) {
@@ -1988,6 +2260,10 @@ function updateCheckoutState() {
             "بياناتك جاهزة. يمكنك إتمام الطلب الآن.";
     }
 }
+
+/* =========================
+   WHATSAPP CHECKOUT
+========================= */
 
 function checkout() {
     if (!cart.length) {
@@ -2013,12 +2289,23 @@ function checkout() {
     let message = " Hello GAME.VEX\n";
     message += "الاسم: " + name + "\n";
     message += "رقم الهاتف: " + phone + "\n\n";
-    message += "الألعاب المطلوبة:\n";
+    message += "المنتجات المطلوبة:\n";
 
     cart.forEach(item => {
-        const selectedMode = item.platform === "PS"
-            ? modeName(item.mode, item.psPlatform || "PS5")
-            : modeName(item.mode);
+        const isPSCard =
+            item.type === "ps-card" ||
+            item.platform === "PS-CARD";
+
+        let selectedMode;
+
+        if (isPSCard) {
+            selectedMode =
+                `PS CARD - متجر ${item.storeName} - $${item.denomination}`;
+        } else {
+            selectedMode = item.platform === "PS"
+                ? modeName(item.mode, item.psPlatform || "PS5")
+                : modeName(item.mode);
+        }
 
         message += "- " + item.name +
             " (" + selectedMode + ") × " +
@@ -2046,5 +2333,62 @@ function checkout() {
     window.open(whatsappURL, "_blank");
 }
 
+/* =========================
+   WINTER SNOW
+========================= */
+
+function createSnow() {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        return;
+    }
+
+    const sides = [
+        document.querySelector(".snow-right"),
+        document.querySelector(".snow-left")
+    ];
+
+    sides.forEach(side => {
+        if (!side) return;
+
+        side.innerHTML = "";
+
+        const amount = window.innerWidth <= 650 ? 9 : 16;
+
+        for (let i = 0; i < amount; i++) {
+            const snowflake = document.createElement("span");
+
+            snowflake.className = "snowflake";
+            snowflake.textContent = Math.random() > 0.5 ? "❄" : "•";
+
+            snowflake.style.left = Math.random() * 85 + "%";
+            snowflake.style.setProperty(
+                "--snow-size",
+                (Math.random() * 8 + 6) + "px"
+            );
+            snowflake.style.setProperty(
+                "--snow-duration",
+                (Math.random() * 9 + 9) + "s"
+            );
+            snowflake.style.setProperty(
+                "--snow-delay",
+                (-Math.random() * 18) + "s"
+            );
+            snowflake.style.setProperty(
+                "--snow-opacity",
+                (Math.random() * 0.45 + 0.3).toFixed(2)
+            );
+            snowflake.style.setProperty(
+                "--snow-drift",
+                (Math.random() * 25 - 12) + "px"
+            );
+
+            side.appendChild(snowflake);
+        }
+    });
+}
+
+
+
 renderAll();
 renderCart();
+createSnow();
