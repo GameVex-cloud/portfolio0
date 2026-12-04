@@ -346,12 +346,7 @@ footer .logo{margin-bottom:10px;color:white}
     }
 }
 
-@media(prefers-reduced-motion:reduce){
-    .snowflake{
-        animation:none;
-        display:none;
-    }
-}
+
 
 @media(max-width:650px){
 .games-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -418,4 +413,269 @@ html{scroll-padding-top:150px}
 .games-grid{grid-template-columns:1fr 1fr}
 .game-cover{height:175px}
 .details-btn,.add-btn{font-size:11px}
+}
+/* =====================================
+   GAME.VEX - MOBILE RESPONSIVE FIX
+===================================== */
+
+@media (max-width: 650px) {
+
+    /* منع ظهور سكرول أفقي */
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: 92%;
+        max-width: 100%;
+    }
+
+    /* Header */
+    .nav {
+        flex-wrap: nowrap;
+        gap: 8px;
+        min-height: 75px;
+        padding: 10px 0;
+    }
+
+    .logo {
+        font-size: 20px;
+        letter-spacing: 0;
+        flex-shrink: 0;
+    }
+
+    .nav-actions {
+        width: auto;
+        min-width: 0;
+        flex: 1;
+        gap: 7px;
+    }
+
+    .search {
+        width: 100%;
+        min-width: 0;
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+
+    .cart-button {
+        padding: 10px 11px;
+        font-size: 12px;
+    }
+
+    /* Navigation */
+    .quick-nav-inner {
+        gap: 8px;
+        padding: 10px 0;
+    }
+
+    .quick-link {
+        padding: 10px 13px;
+        font-size: 11px;
+        flex-shrink: 0;
+    }
+
+    /* Categories */
+    .categories {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 9px;
+    }
+
+    .category-btn {
+        padding: 9px 14px;
+        font-size: 12px;
+    }
+
+    /* IMPORTANT: Two games per row */
+    .games-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px;
+        width: 100%;
+    }
+
+    /* Game cards */
+    .game-card,
+    .ps-card-product {
+        min-width: 0;
+        width: 100%;
+        border-radius: 16px;
+    }
+
+    .game-cover {
+        width: 100%;
+        height: clamp(180px, 55vw, 240px);
+    }
+
+    .game-cover img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .game-info {
+        padding: 11px;
+        min-width: 0;
+    }
+
+    .game-info h3 {
+        font-size: 13px;
+        line-height: 1.8;
+        min-height: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .game-meta {
+        font-size: 11px;
+    }
+
+    .game-price {
+        gap: 6px;
+    }
+
+    .price {
+        font-size: 16px;
+    }
+
+    .old-price {
+        font-size: 11px;
+    }
+
+    .discount-info {
+        font-size: 10px;
+        padding: 5px 7px;
+    }
+
+    /* Buttons */
+    .card-actions {
+        display: flex;
+        gap: 7px;
+        width: 100%;
+    }
+
+    .details-btn,
+    .add-btn {
+        flex: 1;
+        min-width: 0;
+        padding: 10px 4px;
+        font-size: 11px;
+        white-space: normal;
+        line-height: 1.7;
+    }
+
+    /* Badges */
+    .game-badges {
+        top: 8px;
+        right: 7px;
+        left: 7px;
+        gap: 5px;
+    }
+
+    .game-label {
+        font-size: 9px;
+        padding: 4px 7px;
+    }
+
+    /* Sections */
+    .special-section {
+        padding: 12px;
+    }
+
+    .section-heading h2 {
+        font-size: 19px;
+    }
+
+    .section-subtitle {
+        font-size: 11px;
+    }
+
+    /* PS Cards */
+    .ps-card-product-cover {
+        height: 150px;
+    }
+
+    .ps-card-product-info {
+        padding: 11px;
+    }
+
+    .ps-card-product-info h3 {
+        font-size: 13px;
+    }
+
+    .ps-card-value {
+        font-size: 20px;
+    }
+
+    .ps-card-egp {
+        font-size: 16px;
+    }
+
+    .ps-card-stores {
+        gap: 8px;
+    }
+
+    .ps-store-btn {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+
+    /* Details */
+    .details-content {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .details-cover {
+        width: 190px;
+    }
+
+    /* Cart */
+    .cart-drawer {
+        width: 94%;
+        padding: 15px;
+    }
+
+    /* Snow */
+    .snow-side {
+        width: 16px;
+        opacity: .4;
+    }
+
+    /* Footer */
+    .socials {
+        gap: 10px;
+    }
+}
+
+/* Small phones */
+@media (max-width: 380px) {
+
+    .games-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 9px;
+    }
+
+    .game-cover {
+        height: 175px;
+    }
+
+    .game-info {
+        padding: 8px;
+    }
+
+    .game-info h3 {
+        font-size: 12px;
+    }
+
+    .details-btn,
+    .add-btn {
+        font-size: 10px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
 }

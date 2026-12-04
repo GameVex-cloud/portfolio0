@@ -151,7 +151,7 @@ const GAMES = [
         onlinePrice: 800,
         offlinePrice: 250,
         onlineOffer: null,
-        offlineOffer: null,
+        offlineOffer: 180,
         onlineSoldOut: false,
         offlineSoldOut: false,
         featured: true,
